@@ -26,7 +26,7 @@
 name:      Mehmet Kesenek
 role:      Software Developer | Flutter & AI
 location:  Çorum, Türkiye
-website:   mehmet.kesenek.com
+website:   kesenek.net
 focus:     mobile apps · automation · business software · AI integrations
 goal:      open to relocating to the Netherlands 🇳🇱
 ```
@@ -72,7 +72,7 @@ goal:      open to relocating to the Netherlands 🇳🇱
 
 <div align="center">
 
-<a href="https://mehmet.kesenek.com">
+<a href="https://kesenek.net">
   <img src="https://img.shields.io/badge/%F0%9F%8C%90%20View%20my%20full%20portfolio-7C6CF6?style=for-the-badge&logoColor=white" />
 </a>
 
@@ -104,7 +104,7 @@ goal:      open to relocating to the Netherlands 🇳🇱
 
 <div align="center">
 
-<a href="https://mehmet.kesenek.com"><img src="https://img.shields.io/badge/Website-1A73E8?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
+<a href="https://kesenek.net"><img src="https://img.shields.io/badge/Website-1A73E8?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
 <a href="https://www.linkedin.com/in/kesenek/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 <a href="mailto:YOUR-EMAIL@example.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 
