@@ -13,7 +13,7 @@
 &nbsp;
 <a href="https://www.linkedin.com/in/kesenek/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" /></a>
 &nbsp;
-<a href="https://mehmet.kesenek.com"><img src="https://img.shields.io/badge/Website-7C6CF6?style=flat&logo=googlechrome&logoColor=white" /></a>
+<a href="https://kesenek.net"><img src="https://img.shields.io/badge/Website-7C6CF6?style=flat&logo=googlechrome&logoColor=white" /></a>
 
 </div>
 
